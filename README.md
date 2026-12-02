@@ -144,9 +144,9 @@ Execute the notebooks in this order:
 Run them with the working directory set to notebooks/, matching the relative dataset paths used by the project.
 
 ## Future enhancements: 
-[ ] Build an interactive Streamlit application for activity prediction.
-[ ] Train a 1D Convolutional Neural Network (CNN) on raw sensor signals using PyTorch.
-[ ] Compare classical machine learning with deep learning approaches.
-[ ] Explore live sensor-based activity prediction.
+- [ ] Build an interactive Streamlit application for activity prediction.
+- [ ] Train a 1D Convolutional Neural Network (CNN) on raw sensor signals using PyTorch.
+- [ ] Compare classical machine learning with deep learning approaches.
+- [ ] Explore live sensor-based activity prediction.
 
 

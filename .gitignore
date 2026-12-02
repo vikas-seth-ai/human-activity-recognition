@@ -1,1 +1,22 @@
-.venv
+# Python virtual environment
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw UCI HAR dataset
+/human+activity+recognition+using+smartphones/
+
+# Local environment and temporary files
+.env
+.env.*
+*.log

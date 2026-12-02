@@ -30,7 +30,7 @@ The dataset includes predefined training and test sets, with different participa
 **Note**: The raw dataset is not included in this repository. Download it from the UCI website using the link below.
 
 Link to the Dataset:
-https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
+[UCI HAR Dataset](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones).
 
 
 ## The Methodology

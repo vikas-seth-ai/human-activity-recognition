@@ -99,6 +99,24 @@ human-activity-recognition/
 
 The saved Logistic Regression model includes its preprocessing pipeline.
 
+## Live Demo
+
+Try the interactive Human Activity Recognition application:
+
+**[Launch Streamlit App](https://human-activity-recognition-using-smartphones.streamlit.app/)**
+
+The application allows users to:
+- Explore sample sensor data.
+- Run activity predictions.
+- Compare predictions against actual activities.
+- Examine correctly and incorrectly classified observations.
+- Upload compatible CSV files and download predictions.
+
+**Note:** The sample dataset is deliberately curated to include
+challenging observations. Its accuracy does not represent the
+model's overall test accuracy of 94.98%.
+
+
 ## How to Reproduce
 
 #### Clone the Repository

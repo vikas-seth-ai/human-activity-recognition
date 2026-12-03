@@ -69,7 +69,7 @@ The best models were subsequently evaluated using the official held-out test set
 The confusion matrix highlights the activities
 that were most frequently misclassified.
 
-![Logistic Regression Confusion Matrix](reports/figures/logistic_regression_confusion_matrix.png)
+![Logistic Regression Confusion Matrix](reports/figures/logistic_regression_test_confusion_matrix.png)
 
 #### Key Findings
 - Logistic Regressionion outperformed Random Forest on both cross-validation and final test evaluation.

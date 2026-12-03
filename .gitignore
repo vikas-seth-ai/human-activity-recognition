@@ -20,3 +20,6 @@ __pycache__/
 .env
 .env.*
 *.log
+
+# Local dataset - do not upload to GitHub
+/src/data/
